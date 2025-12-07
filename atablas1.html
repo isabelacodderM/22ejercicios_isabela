@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filtrado de Tabla</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        input[type="text"] {
+            padding: 10px;
+            margin-bottom: 20px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        #tabla {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        #tabla th, #tabla td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        #tabla th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Filtrar Tabla</h1>
+
+    <input type="text" id="filtro" placeholder="Buscar)">
+    
+    <table id="tabla">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+                <th>Ciudad</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Juan</td><td>25</td><td>Madrid</td></tr>
+            <tr><td>Ana</td><td>30</td><td>Barcelona</td></tr>
+            <tr><td>Jose</td><td>32</td><td>Granada</td></tr>
+            <tr><td>Pedro</td><td>35</td><td>Valencia</td></tr>
+            <tr><td>Lucía</td><td>28</td><td>Sevilla</td></tr>
+        </tbody>
+    </table>
+
+    <script src="script.js"></script> 
+</body>
+</html>
